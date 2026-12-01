@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#21152e">
+  <title>Walkthrough — The Post-Human Material Library</title>
+
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+  <script type="module" crossorigin src="/post-human-material-library/assets/walkthrough-DFL6J9eQ.js"></script>
+  <link rel="modulepreload" crossorigin href="/post-human-material-library/assets/navigation-DGK-v2GJ.js">
+  <link rel="stylesheet" crossorigin href="/post-human-material-library/assets/navigation-DThTdAaI.css">
+  <link rel="stylesheet" crossorigin href="/post-human-material-library/assets/walkthrough-8qfro0mK.css">
+<script>
+  document.addEventListener('click', event => {
+    if (!event.target.closest?.('#leave-reflection')) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    location.assign('https://post-human-material-library-prototype.shaiqparacha123.chatgpt.site/bio-pop/#reflection');
+  }, true);
+</script>
+</head>
+<body>
+  <canvas id="space" aria-label="A continuous 3D walkthrough from the entrance to the Reflection Chamber" aria-describedby="cover-description"></canvas>
+  <p id="cover-description" class="visually-hidden"></p>
+  <div class="shade" aria-hidden="true"></div>
+  <header>
+    <a href="#" id="reset" aria-label="Return to the entrance">PHML <span>/ 2086</span></a>
+    <button type="button" id="map">Library map</button>
+    <button type="button" id="quality" aria-pressed="false">Light mode</button>
+  </header>
+  <main id="chapter-copy">
+    <div class="chapter-heading">
+      <div>
+        <p class="eyebrow" id="chapter">Entrance</p>
+        <h1 id="title" tabindex="-1">The Post-Human Material Library</h1>
+        <p id="chapter-description" hidden></p>
+      </div>
+      <div class="actions">
+        <button type="button" class="primary" id="next">Enter the library</button>
+        <button type="button" class="back" id="back" hidden>Back</button>
+        <button type="button" class="primary" id="leave-reflection" hidden>Leave a reflection</button>
+      </div>
+    </div>
+    <nav id="project-directory" aria-label="The 2086 Collection projects" hidden></nav>
+    <section id="section-introduction" aria-labelledby="title" hidden>
+      <h2>Collection premise</h2>
+      <div id="intro-premise"></div>
+    </section>
+    <section id="collection-shelf" aria-label="Specimens in this gallery" hidden>
+      <div class="shelf-controls">
+        <button type="button" id="shelf-back" aria-label="Previous specimens">←</button>
+        <button type="button" id="shelf-next" aria-label="More specimens">→</button>
+      </div>
+      <div id="specimen-rail" aria-label="Specimen cards"></div>
+    </section>
+  </main>
+  <footer>
+    <span id="location" aria-live="polite">Entrance</span>
+    <div class="track" aria-hidden="true"><i id="progress"></i></div>
+    <p id="hint">Scroll to travel <span>·</span> Click to glide</p>
+    <button type="button" id="pause" hidden>Pause</button>
+    <button type="button" id="cancel-visit" class="back" hidden>Back to gallery</button>
+  </footer>
+  <dialog id="map-dialog" aria-labelledby="map-title">
+    <button type="button" id="close">Close</button>
+    <h2 id="map-title">Library map</h2>
+    <nav id="map-stops" aria-label="Walkthrough stops"></nav>
+    <a class="catalogue-link" href="/post-human-material-library/?catalogue">Browse the full catalogue</a>
+  </dialog>
+  <dialog id="record-dialog" aria-labelledby="record-title">
+    <div class="record-header">
+      <div><p class="eyebrow" id="record-kicker"></p><h2 id="record-title" tabindex="-1"></h2></div>
+      <button type="button" class="back" id="close-record">Back to gallery</button>
+    </div>
+    <div class="record-layout" tabindex="0" role="region" aria-label="Exhibit information">
+      <figure id="record-figure"></figure>
+      <div>
+        <div class="record-switch">
+          <button type="button" id="record-design" aria-pressed="true">Speculative design</button>
+          <button type="button" id="record-landscape" aria-pressed="false">Scientific landscape</button>
+        </div>
+        <nav id="project-views" aria-label="Project images" hidden></nav>
+        <div id="record-details"></div>
+      </div>
+    </div>
+    <nav class="record-navigation" aria-label="Specimen sequence">
+      <button type="button" class="back" id="previous-material">Previous</button>
+      <button type="button" class="primary" id="next-material">Next specimen</button>
+    </nav>
+  </dialog>
+  <section id="fallback" hidden>
+    <h2>The 3D walkthrough couldn’t open.</h2>
+    <a href="/post-human-material-library/?catalogue">Browse the full catalogue</a>
+  </section>
+  <dialog id="feedback-dialog" aria-labelledby="feedback-title">
+    <button type="button" class="back" id="close-feedback">Close</button>
+    <h2 id="feedback-title">What stays with you?</h2>
+    <form id="feedback-form">
+      <label for="feedback-message">Share a reflection, question, or concern.</label>
+      <textarea id="feedback-message" name="message" rows="5" maxlength="4000" required></textarea>
+      <p>Your message goes privately to the library team.</p>
+      <button type="submit" class="primary">Send reflection</button>
+      <p role="status" aria-live="polite"></p>
+    </form>
+  </dialog>
+</body>
+</html>
