@@ -7,10 +7,10 @@
   <title>Walkthrough — The Post-Human Material Library</title>
 
   <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
-  <script type="module" crossorigin src="/post-human-material-library/assets/walkthrough-CId3ArfS.js"></script>
-  <link rel="modulepreload" crossorigin href="/post-human-material-library/assets/navigation-Y4xUPfrz.js">
+  <script type="module" crossorigin src="/post-human-material-library/assets/walkthrough-B8kxhwvt.js"></script>
+  <link rel="modulepreload" crossorigin href="/post-human-material-library/assets/navigation-Dfi8Da_K.js">
   <link rel="stylesheet" crossorigin href="/post-human-material-library/assets/navigation-xjoTUfkQ.css">
-  <link rel="stylesheet" crossorigin href="/post-human-material-library/assets/walkthrough-Kxl3QRhe.css">
+  <link rel="stylesheet" crossorigin href="/post-human-material-library/assets/walkthrough-SGpwvodd.css">
 </head>
 <body>
   <canvas id="space" aria-label="A continuous 3D walkthrough from the entrance to the Reflection Chamber" aria-describedby="cover-description"></canvas>
@@ -31,8 +31,9 @@
       <div class="actions">
         <button type="button" class="primary" id="next">Enter the library</button>
         <button type="button" class="back" id="back" hidden>Back</button>
-        <button type="button" class="primary" id="leave-reflection" hidden>Leave a reflection</button>
+        <button type="button" class="primary" id="leave-reflection" aria-describedby="feedback-timing" hidden disabled>Leave feedback</button>
       </div>
+      <p id="feedback-timing" hidden>Feedback opens after a quiet moment.</p>
     </div>
     <nav id="project-directory" aria-label="The 2086 Collection projects" hidden></nav>
     <section id="section-introduction" aria-labelledby="title" hidden>
@@ -92,7 +93,7 @@
       <label for="feedback-message">Share a reflection, question, or concern.</label>
       <textarea id="feedback-message" name="message" rows="5" maxlength="4000" required></textarea>
       <p>Your message goes privately to the library team.</p>
-      <button type="submit" class="primary">Send reflection</button>
+      <button type="submit" class="primary">Send feedback</button>
       <p role="status" aria-live="polite"></p>
     </form>
   </dialog>
