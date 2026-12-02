@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 350" role="img">
+  <title>II — Breathing state</title>
+  <defs>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#638477" stroke-opacity=".16"/></pattern>
+    <linearGradient id="cloth" x1="0" x2="100%" y1="0" y2="29%"><stop stop-color="#d2c7ac"/><stop offset=".46" stop-color="#f1ebd6"/><stop offset=".67" stop-color="#e7dfc7"/><stop offset="1" stop-color="#cbbfa3"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="358" height="348" rx="10" fill="#f6f1e4" stroke="#9bb2a6"/>
+  <rect x="11" y="11" width="338" height="328" rx="5" fill="url(#grid)" stroke="#c4cebf"/>
+  <path d="M180 26V326M45 105H315M45 281H315" stroke="#7f9d91" opacity=".53" stroke-dasharray="4 5"/>
+  <ellipse cx="180" cy="319" rx="94" ry="9" fill="#637e6e" opacity=".15"/>
+  <path d="M143 285q-7 13-8 30 15 8 31 1l8-31m43 0q7 13 8 30-15 8-31 1l-8-31M157 90h46v211h-46Z" fill="#a8b7a1" stroke="#536e5f" stroke-width="1.55" stroke-linejoin="round"/>
+  <path d="M166 65h28l4 28h-36Z" fill="#c7b99a" stroke="#8b7b64" stroke-width="1.45"/>
+  <circle cx="180" cy="54" r="24" fill="#d2c3a5" stroke="#8b7b64" stroke-width="1.45"/>
+  <path d="M159 89q-39 0-70 33l-24 102 27 12 32-82-20 140q33 22 70 9l6-173 6 173q37 13 70-9l-20-140 32 82 27-12-24-102q-31-33-70-33l-21 30Z" fill="url(#cloth)" stroke="#5f6e60" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M159 89l21 30 21-30m-21 30v183M130 175l-15 119m24-116-13 120m24-120-12 124m23-123-8 125m15-123-5 123m67-129 15 119m-24-116 13 120m-24-120 12 124m-23-123 8 125m-15-123 5 123" fill="none" stroke="#899280" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M169 92l11 17 11-17" fill="none" stroke="#3a6558" stroke-width="2"/>
+  <defs>
+    <g id="vents">
+      <path d="M166 112l-26 9-3 12 31-9Zm2 16-31 9-3 12 34-9Zm0 16-34 9-3 12 37-9Zm0 16-37 9-3 12 40-9Zm0 16-40 9-3 12 43-9Z" fill="#618174" stroke="#30574c" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M131 130q-15 5-26-7m24 22q-15 4-27-6m24 22q-15 5-27-6m24 22q-15 5-27-6m24 21q-15 5-27-5" fill="none" stroke="#568592" stroke-width="1.65" stroke-linecap="round" stroke-dasharray="2 4"/>
+    </g></defs><use href="#vents"/><use href="#vents" transform="translate(360 0) scale(-1 1)"/>
+
+</svg>

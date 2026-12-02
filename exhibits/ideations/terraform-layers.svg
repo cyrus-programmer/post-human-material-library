@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 551" role="img">
+  <title>TERRAFORM / Proposed textile architecture</title>
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#426b61" stroke-opacity=".12"/></pattern>
+    <pattern id="silk" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(31)"><rect width="9" height="9" fill="#f8f2e1"/><path d="M0 2h9M2 0v9" fill="none" stroke="#b7aa8d" stroke-width=".8"/></pattern>
+    <pattern id="cellulose" width="19" height="9" patternUnits="userSpaceOnUse"><rect width="19" height="9" fill="#b8cbb3"/><path d="M0 4q5-5 10 0t10 0" fill="none" stroke="#6a8d79" stroke-width="1.1"/></pattern>
+    <pattern id="lining" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="10" height="10" fill="#e6d2a7"/><path d="M0 3h10M3 0v10" fill="none" stroke="#bfa578" stroke-width="1.1"/></pattern>
+    <linearGradient id="flap" x2="0" y2="100%"><stop stop-color="#f0f0d8"/><stop offset="1" stop-color="#d0ddc7"/></linearGradient>
+    <marker id="warm-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m1 1 5 3-5 3" fill="none" stroke="#a6563a" stroke-width="1.2"/></marker>
+    <marker id="flow-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="m1 1 5 3-5 3" fill="none" stroke="#4a7c84" stroke-width="1.2"/></marker>
+    <path id="layer" d="M36 152 275 98 420 171 181 226Z"/>
+    <path id="lip" d="M36 152 181 226 420 171v10L181 237 36 163Z"/>
+    <path id="vent" d="m0 0 61-14-29-26C18-55 8-35 0 0Z"/>
+    <path id="drop" d="M0-15C-6-6-8 0-8 4a8 8 0 0 0 16 0c0-4-2-10-8-19Z"/>
+  </defs>
+  <rect x="1" y="1" width="598" height="549" rx="10" fill="#f5f0e3" stroke="#9eafa0"/>
+  <rect x="12" y="12" width="576" height="527" rx="5" fill="url(#grid)" stroke="#c1c9b7"/>
+  <g transform="translate(74 64)" fill="#d8aa55" stroke="#b6814a" stroke-width="1.7">
+    <circle r="21"/>
+    <path d="M0-31v-8m0 70v8M-31 0h-8m70 0h8m-61-22-6-6m50 50 6 6m0-56-6 6m-50 50 6-6"/>
+  </g>
+  <g transform="translate(0 228)" stroke="#a08459" stroke-width="1.4"><use href="#lip" fill="#c9ab78"/><use href="#layer" fill="url(#lining)"/></g>
+  <g fill="#76989a" stroke="#4f7d83" stroke-width="1"><use href="#drop" x="135" y="411"/><use href="#drop" x="238" y="413"/></g>
+  <g transform="translate(0 115)" stroke="#6e8874" stroke-width="1.4"><use href="#lip" fill="#8fa995"/><use href="#layer" fill="url(#cellulose)"/></g>
+  <g fill="url(#flap)" stroke="#628072" stroke-width="1.5">
+    <use href="#vent" x="71" y="277"/><use href="#vent" x="123" y="265"/><use href="#vent" x="175" y="253"/><use href="#vent" x="227" y="241"/><use href="#vent" x="279" y="229"/>
+  </g>
+  <g fill="none" stroke="#4a7c84" stroke-width="2.1" stroke-dasharray="5 6" marker-end="url(#flow-arrow)">
+    <path d="M117 390C87 334 173 330 163 258"/><path d="M240 390C218 346 304 308 296 223"/>
+  </g>
+  <g stroke="#9a896d" stroke-width="1.4"><use href="#lip" fill="#c8b79a"/><use href="#layer" fill="url(#silk)"/></g>
+  <path d="M70 109l56 36 56-61" fill="none" stroke="#a6563a" stroke-width="2.6" marker-end="url(#warm-arrow)"/>
+  <g fill="none" stroke="#517065" stroke-width="1.55">
+    <path d="M420 171h12v-34h10"/><path d="M420 286h12v-33h10"/><path d="M420 399h12v-32h10"/>
+  </g>
+  <g fill="#3e6c62"><circle cx="420" cy="171" r="3"/><circle cx="420" cy="286" r="3"/><circle cx="420" cy="399" r="3"/></g>
+  <g fill="#25473e" font-family="system-ui,sans-serif" font-size="18.5" font-weight="600">
+    <text x="447" y="130">01 / Reflective<tspan x="447" dy="24">silk surface</tspan></text>
+    <text x="447" y="246">02 / Responsive<tspan x="447" dy="24">cellulose</tspan></text>
+    <text x="447" y="359">03 / Moisture-<tspan x="447" dy="24">managing lining</tspan></text>
+  </g>
+  <path d="M40 473H560" stroke="#a2b4a4"/>
+  <g text-anchor="middle" fill="#31564e">
+    <text x="300" y="501" font-family="Georgia,serif" font-size="25">TERRAFORM / Proposed textile architecture</text>
+    <text x="300" y="525" font-family="system-ui,sans-serif" font-size="16">Conceptual exploded view of the three functional textile components.</text>
+  </g>
+</svg>

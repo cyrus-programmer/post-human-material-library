@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 646" role="img">
+  <title>Proposed MEERAS fabrication pathway</title>
+  <defs>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#aa904e" stroke-opacity=".13"/></pattern>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M2 1l4 3-4 3" fill="none" stroke="#91754a" stroke-width="1.3"/></marker>
+  <g id="microbe"><rect x="-14" y="-5.5" width="28" height="11" rx="5.5" fill="#668374" stroke="#3e5a4d"/><path d="M-9 0h10m13 0q5-5 9 1t9 0" fill="none" stroke="#9db3a3" stroke-width="1.2"/><circle cx="7" r="1.7" fill="#f1e9cf"/></g>
+  <g id="crystal"><path d="m0-10 12-4 10 7-4 15-14 3-8-10Z" fill="currentColor" stroke="#937a57" stroke-width="1.15"/><path d="m0-10 8 7 14-4M8-3 4 11" fill="none" stroke="#a59276" stroke-width=".8"/></g>
+  <g id="jar"><rect x="-24" y="-21" width="48" height="47" rx="6" fill="#f8eed6" stroke="#80643e" stroke-width="1.5"/><path d="M-24 -5H24V21q0 5-5 5h-38q-5 0-5-5Z" fill="#d6e2cd"/><rect x="-26" y="-26" width="52" height="9" rx="2.5" fill="#aa834a"/><use href="#microbe" transform="translate(-7 7) rotate(24) scale(.45)"/><use href="#microbe" transform="translate(11 19) rotate(-23) scale(.42)"/></g>
+  <g id="flask"><path d="M-10-27h20v17l16 30a4 4 0 0 1-4 6h-44a4 4 0 0 1-4-6l16-30Z" fill="#f5f0de" stroke="#55705e" stroke-width="1.7"/><path d="M-15 3q16-6 30 1l10 18q1 2-3 2h-44q-3 0-3-2Z" fill="#a9b9a1"/><path d="M-9-21H9M-10-13H9" stroke="#779485" stroke-width="1.5"/></g>
+  <pattern id="pore" width="9" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#ab8c59"/><circle cx="6" cy="6" r="1.0" fill="#bc9d6e"/></pattern>
+  <g id="scaffold"><circle r="26" fill="#edd9b1" stroke="#a18252" stroke-width="1.4"/><circle r="24" fill="url(#pore)"/><circle r="6" fill="#a78b61" opacity=".64"/></g>
+  <clipPath id="mineral"><circle r="26"/></clipPath>
+  <g id="mineral-bead"><circle r="26" fill="#9cac9b" stroke="#647966" stroke-width="1.4"/><g clip-path="url(#mineral)" color="#e3d4ae"><use href="#crystal" transform="translate(-9 -13) scale(.65)"/><use href="#crystal" transform="translate(1 6) rotate(79) scale(.8)"/><use href="#crystal" transform="translate(16 -9) rotate(38) scale(.65)"/><use href="#crystal" transform="translate(-22 12) rotate(23) scale(.54)"/><use href="#crystal" transform="translate(15 17) rotate(13) scale(.6)"/></g></g>
+  <radialGradient id="finish" cx=".30" cy=".22" r=".85"><stop stop-color="#faf4da"/><stop offset=".59" stop-color="#d9ccae"/><stop offset="1" stop-color="#a99577"/></radialGradient>
+  <g id="polish"><ellipse rx="28" ry="24" fill="url(#finish)" stroke="#927a5c"/><ellipse rx="4.5" ry="6" fill="#85735b"/></g>
+  <g id="mount"><path d="M-29-15Q0 12 29-15" stroke="#ac8143" stroke-width="8" fill="none"/><path d="M0-1V10" stroke="#977243" stroke-width="3"/><ellipse cy="18" rx="9" ry="11" fill="url(#finish)" stroke="#a98e69"/><path d="m-23-11 3-5m7 11 2-6m20 6-3-6m14 0-3-5" stroke="#f8dfa2" stroke-width="1.8"/></g>
+</defs>
+  <rect x="1" y="1" width="598" height="644" rx="12" fill="#f8f0df" stroke="#c3a77a"/><rect x="11" y="11" width="578" height="624" rx="7" fill="url(#grid)" stroke="#d2be96"/>
+  <g font-family="system-ui,sans-serif">
+    <g transform="translate(22 22)">
+      <path d="M46 86v13" stroke="#91754a" stroke-width="1.5" marker-end="url(#arrow)"/>
+      <rect width="556" height="86" rx="8" fill="#edf0e2" stroke="#b2bdac"/>
+      <path d="M89 11V75" stroke="#b6c2b0"/>
+      <use href="#jar" transform="translate(45 43)"/>
+      <text x="105" y="31" fill="#332a22" font-size="23" font-weight="620">01. Culture preservation</text>
+      <text x="105" y="56" fill="#4f4535" font-size="19"><tspan x="105" dy="0">Maintain the ancestral microbial lineage.</tspan></text>
+      </g>
+    <g transform="translate(22 124)">
+      <path d="M46 86v13" stroke="#91754a" stroke-width="1.5" marker-end="url(#arrow)"/>
+      <rect width="556" height="86" rx="8" fill="#f6ead2" stroke="#d1b98e"/>
+      <path d="M89 11V75" stroke="#d7c5a2"/>
+      <use href="#flask" transform="translate(45 43)"/>
+      <text x="105" y="31" fill="#332a22" font-size="23" font-weight="620">02. Microbial propagation</text>
+      <text x="105" y="56" fill="#4f4535" font-size="19"><tspan x="105" dy="0">Verify purity and mineralisation activity.</tspan></text>
+      </g>
+    <g transform="translate(22 226)">
+      <path d="M46 86v13" stroke="#91754a" stroke-width="1.5" marker-end="url(#arrow)"/>
+      <rect width="556" height="86" rx="8" fill="#edf0e2" stroke="#b2bdac"/>
+      <path d="M89 11V75" stroke="#b6c2b0"/>
+      <use href="#scaffold" transform="translate(45 43)"/>
+      <text x="105" y="31" fill="#332a22" font-size="23" font-weight="620">03. Scaffold fabrication</text>
+      <text x="105" y="56" fill="#4f4535" font-size="19"><tspan x="105" dy="0">Define the personalised bead geometry.</tspan></text>
+      </g>
+    <g transform="translate(22 328)">
+      <path d="M46 86v13" stroke="#91754a" stroke-width="1.5" marker-end="url(#arrow)"/>
+      <rect width="556" height="86" rx="8" fill="#f6ead2" stroke="#d1b98e"/>
+      <path d="M89 11V75" stroke="#d7c5a2"/>
+      <use href="#mineral-bead" transform="translate(45 43)"/>
+      <text x="105" y="31" fill="#332a22" font-size="23" font-weight="620">04. Biomineralisation</text>
+      <text x="105" y="56" fill="#4f4535" font-size="19"><tspan x="105" dy="0">Deposit CaCO₃ within the organic matrix.</tspan></text>
+      </g>
+    <g transform="translate(22 430)">
+      <path d="M46 86v13" stroke="#91754a" stroke-width="1.5" marker-end="url(#arrow)"/>
+      <rect width="556" height="86" rx="8" fill="#edf0e2" stroke="#b2bdac"/>
+      <path d="M89 11V75" stroke="#b6c2b0"/>
+      <use href="#polish" transform="translate(45 43)"/>
+      <text x="105" y="31" fill="#332a22" font-size="23" font-weight="620">05. Stabilisation and finishing</text>
+      <text x="105" y="56" fill="#4f4535" font-size="19"><tspan x="105" dy="0">Clean, deactivate, polish and validate.</tspan></text>
+      </g>
+    <g transform="translate(22 532)">
+
+      <rect width="556" height="86" rx="8" fill="#f6ead2" stroke="#d1b98e"/>
+      <path d="M89 11V75" stroke="#d7c5a2"/>
+      <use href="#mount" transform="translate(45 43)"/>
+      <text x="105" y="31" fill="#332a22" font-size="23" font-weight="620">06. Jewellery integration</text>
+      <text x="105" y="56" fill="#4f4535" font-size="19"><tspan x="105" dy="0">Mount the bead within the Guluband.</tspan><tspan x="105" dy="22">Preserve the parent culture separately.</tspan></text>
+      </g>
+  </g>
+</svg>

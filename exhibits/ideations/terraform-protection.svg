@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 350" role="img">
+  <title>III — Protection state</title>
+  <defs>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#638477" stroke-opacity=".16"/></pattern>
+    <linearGradient id="cloth" x1="0" x2="100%" y1="0" y2="29%"><stop stop-color="#d2c7ac"/><stop offset=".46" stop-color="#f1ebd6"/><stop offset=".67" stop-color="#e7dfc7"/><stop offset="1" stop-color="#cbbfa3"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="358" height="348" rx="10" fill="#f6f1e4" stroke="#9bb2a6"/>
+  <rect x="11" y="11" width="338" height="328" rx="5" fill="url(#grid)" stroke="#c4cebf"/>
+  <path d="M180 26V326M45 105H315M45 281H315" stroke="#7f9d91" opacity=".53" stroke-dasharray="4 5"/>
+  <ellipse cx="180" cy="319" rx="94" ry="9" fill="#637e6e" opacity=".15"/>
+  <path d="M143 285q-7 13-8 30 15 8 31 1l8-31m43 0q7 13 8 30-15 8-31 1l-8-31M157 90h46v211h-46Z" fill="#a8b7a1" stroke="#536e5f" stroke-width="1.55" stroke-linejoin="round"/>
+  <path d="M166 65h28l4 28h-36Z" fill="#c7b99a" stroke="#8b7b64" stroke-width="1.45"/>
+  <circle cx="180" cy="54" r="24" fill="#d2c3a5" stroke="#8b7b64" stroke-width="1.45"/>
+  <path d="M159 89q-39 0-70 33l-24 102 27 12 32-82-20 140q33 22 70 9l6-173 6 173q37 13 70-9l-20-140 32 82 27-12-24-102q-31-33-70-33l-21 30Z" fill="url(#cloth)" stroke="#5f6e60" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M159 89l21 30 21-30m-21 30v183M130 175l-15 119m24-116-13 120m24-120-12 124m23-123-8 125m15-123-5 123m67-129 15 119m-24-116 13 120m-24-120 12 124m-23-123 8 125m-15-123 5 123" fill="none" stroke="#899280" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M169 92l11 17 11-17" fill="none" stroke="#3a6558" stroke-width="2"/>
+
+  <g>
+    <path d="M151 98C150 69 153 27 180 25c27 2 30 44 29 73l90 31-18 47q-101-30-202 0l-18-47Z" fill="#eae2c7" stroke="#50675a" stroke-width="1.75" stroke-linejoin="round"/>
+    <path d="M159 91c-1-32 9-55 21-56 12 1 22 24 21 56M180 98q-18 23-22 63m22-63q-32 17-47 67m47-67q-48 21-69 72m69-72q-64 19-91 61m91-61v60m0-60q18 23 22 63m-22-63q32 17 47 67m-47-67q48 21 69 72m-69-72q64 19 91 61" fill="none" stroke="#8d9981" stroke-width="1.2"/>
+    <path d="M79 166q101-30 202 0" fill="none" stroke="#496f63" stroke-width="3"/>
+  </g>
+</svg>
